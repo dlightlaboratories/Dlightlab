@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dlight Laboratories</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin: 0; padding: 0;}
+    header {background: #0a4d68; color: white; padding: 15px; text-align: center;}
+    nav {background: #088395; padding: 10px; text-align: center;}
+    nav a {color: white; margin: 10px; text-decoration: none; font-weight: bold;}
+    .hero {background: #e3f6f5; padding: 50px; text-align: center;}
+    .section {padding: 40px;}
+    .products {display: flex; gap: 20px; flex-wrap: wrap;}
+    .card {border: 1px solid #ccc; padding: 20px; width: 250px; border-radius: 10px;}
+    footer {background: #0a4d68; color: white; text-align: center; padding: 15px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Dlight Laboratories Pvt Ltd</h1>
+  <p>Committed to Quality Healthcare</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#about">About</a>
+  <a href="#products">Products</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h2>Innovating Healthcare Solutions</h2>
+  <p>Trusted pharmaceutical company delivering high-quality medicines.</p>
+</section>
+
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>Dlight Laboratories Pvt Ltd is a fast-growing pharmaceutical company focused on delivering safe, effective, and affordable healthcare solutions. We specialize in nutraceuticals, general medicines, and specialty products.</p>
+</section>
+
+<section id="products" class="section">
+  <h2>Our Products</h2>
+  <div class="products">
+    <div class="card">
+      <h3>DVB12</h3>
+      <p>Vitamin B12 supplement for energy & brain health.</p>
+    </div>
+    <div class="card">
+      <h3>Vitamin D3 Nano Shot</h3>
+      <p>Boost immunity and bone strength.</p>
+    </div>
+    <div class="card">
+      <h3>MFD-SPAS</h3>
+      <p>Effective relief for abdominal pain & spasms.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <p>Email: info@dlightlabs.com</p>
+  <p>Phone: +91-XXXXXXXXXX</p>
+  <p>Address: Mumbai, India</p>
+</section>
+
+<footer>
+  <p>© 2026 Dlight Laboratories Pvt Ltd. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
